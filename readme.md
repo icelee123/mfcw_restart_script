@@ -56,3 +56,7 @@ crontab -e
 2. 缓存不存在或已失效时，自动重新登录获取新 JWT
 3. 获取所有 dcimcloud 类型且状态为 Active 的主机
 4. 逐个检查主机运行状态，关机则自动硬重启
+
+# check_ping_restart.sh
+
+在状态异常重启前检查ping, 如果ping正常则不执行重启（主要针对主控异常的“未知”状态）。
