@@ -60,3 +60,7 @@ crontab -e
 # check_ping_restart.sh
 
 在状态异常重启前检查ping, 如果ping正常则不执行重启（主要针对主控异常的“未知”状态）。
+
+# check_restart_openwrt.sh
+
+兼容openwrt的纯sh脚本，基于check_ping_restart.sh修改
